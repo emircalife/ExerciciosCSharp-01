@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\emirc\\source\\repos\\Desafios CSharp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E824D450-57BF-4A46-861C-0FDD3E11DD23}|Desafios CSharp\\Desafios CSharp.csproj|c:\\users\\emirc\\source\\repos\\desafios csharp\\desafios csharp\\exercicio06.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E824D450-57BF-4A46-861C-0FDD3E11DD23}|Desafios CSharp\\Desafios CSharp.csproj|solutionrelative:desafios csharp\\exercicio06.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Exercicio06.cs",
+              "DocumentMoniker": "C:\\Users\\emirc\\source\\repos\\Desafios CSharp\\Desafios CSharp\\Exercicio06.cs",
+              "RelativeDocumentMoniker": "Desafios CSharp\\Exercicio06.cs",
+              "ToolTip": "C:\\Users\\emirc\\source\\repos\\Desafios CSharp\\Desafios CSharp\\Exercicio06.cs",
+              "RelativeToolTip": "Desafios CSharp\\Exercicio06.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAQwDoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T14:05:46.786Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
